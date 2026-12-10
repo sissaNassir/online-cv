@@ -185,12 +185,27 @@ projects:
 publications:
     title: Publications
     intro: |
-      Nothing to see here at the moment. 
+      Selected peer-reviewed journal and conference publications already published.
     papers:
-      - title: DDPG-based Automatic Antenna Tilt Angle Configuration with Counterfactual Explanations
-        link: https://ieeexplore.ieee.org/document/11326377
+      - title: "Privacy-Oriented Joint Task Offloading, Scheduling, and Resource Allocation in the Dataspace-Enabled Healthcare Metaverse"
+        link: ""
+        authors: Feiyu He, Silvia Zandoli, Armir Bujari, Paolo Bellavista, Amir Taherkordi, Schahram Dustdar, Jianhua Liu
+        conference: IEEE Transactions on Mobile Computing, 2026
+
+      - title: "Explainable Functional Safety for Autonomous Vehicles: Integrating V2X and SOTIF Constraints"
+        link: ""
+        authors: Silvia Zandoli, Luca Foschini
+        conference: 2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall), pp. 1-5, 2026
+
+      - title: "Bridging the Reality Gap in O-RAN Networks: Designing Robust RL-based xApps for Heterogeneous Real-World Deployments"
+        link: ""
+        authors: Silvia Zandoli, Angelo Feraudo, Domenico Scotece, Luca Foschini, Paolo Bellavista
+        conference: IEEE International Conference on Communications (ICC 2026), pp. 1-6, 2026
+
+      - title: "DDPG-based Automatic Antenna Tilt Angle Configuration with Counterfactual Explanations"
+        link: ""
         authors: Silvia Zandoli, Domenico Scotece, Luca Foschini
-        conference: ISCC 2025
+        conference: IEEE Symposium on Computers and Communications (ISCC), 2025
 
 achievements:
   title: Skills learned at university
